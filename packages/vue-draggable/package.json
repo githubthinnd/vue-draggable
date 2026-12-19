@@ -159,7 +159,7 @@
   "devDependencies": {
     "@types/node": "catalog:",
     "@vue/test-utils": "catalog:",
-    "acorn": "^8.15.0",
+    "acorn": "^8.19.2",
     "esbuild": "catalog:",
     "happy-dom": "catalog:",
     "rollup": "catalog:",
