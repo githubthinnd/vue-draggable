@@ -17,7 +17,7 @@
     "@stacklogs/vue-draggable": "workspace:*",
     "@types/node": "catalog:",
     "@vitejs/plugin-vue": "catalog:",
-    "html-to-image": "^1.11.13",
+    "html-to-image": "^2.3.3",
     "typescript": "catalog:",
     "vite": "catalog:",
     "vue": "catalog:",
